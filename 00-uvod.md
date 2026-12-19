@@ -24,7 +24,7 @@ Pri výklade treba mať na zreteli niekoľko osobitostí komentovaného znenia:
 
 ## Systematika zákona
 
-Zákon má článkovú štruktúru. Čl. I obsahuje vlastnú úpravu komory a nie je členený na časti; jeho ustanovenia sú zoskupené pod nadpismi:
+Zákon má článkovú štruktúru. Čl. I obsahuje vlastnú úpravu komory a nie je členený na časti; zákon v ňom používa skupinové nadpisy „Orgány komory“, „Disciplinárna zodpovednosť“ a „Spoločné a prechodné ustanovenia“. Obsahovo možno jeho ustanovenia zoskupiť takto:
 
 - **Úvodné ustanovenia a pôsobnosť** (§ 1 – § 3) – predmet zákona, zriadenie a postavenie komory, pôsobnosť komory.
 - **Kominárske práce a odborná spôsobilosť** (§ 3a – § 3g) – členenie kominárskych prác, odborná spôsobilosť revízneho technika komínov, rozsah a vykonávanie odbornej prípravy, overovanie a osvedčovanie odbornej spôsobilosti, osvedčovanie písomností pečiatkou.
